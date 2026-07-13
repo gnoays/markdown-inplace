@@ -8,7 +8,9 @@ It is built for notes that live next to code: explanations, TODOs, API docs, des
 [![Open VSX Version](https://img.shields.io/open-vsx/v/gnoays/markdown-inplace)](https://open-vsx.org/extension/gnoays/markdown-inplace)
 [![VS Marketplace](https://img.shields.io/badge/VS%20Marketplace-install-007ACC)](https://marketplace.visualstudio.com/items?itemName=gnoays.markdown-inplace)
 [![CI](https://github.com/gnoays/markdown-inplace/actions/workflows/ci.yml/badge.svg)](https://github.com/gnoays/markdown-inplace/actions/workflows/ci.yml)
-[![License](https://img.shields.io/github/license/gnoays/markdown-inplace)](LICENSE)
+[![License](https://img.shields.io/github/license/gnoays/markdown-inplace)](https://github.com/gnoays/markdown-inplace/blob/main/LICENSE)
+
+![Demo: raw Markdown comments rendered in place](https://github.com/gnoays/markdown-inplace/raw/main/images/demo.gif)
 
 ## What It Does
 
@@ -86,4 +88,4 @@ The command palette also includes:
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+MIT License. See [LICENSE](https://github.com/gnoays/markdown-inplace/blob/main/LICENSE).
