@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 - 2026-07-13
+
+- Added a demo GIF to the README.
+- Stopped rewriting relative README links during packaging so Markdown syntax examples in code spans stay intact on the marketplace pages.
+
 ## 0.2.0 - 2026-06-28
 
 - Improved inline Markdown parsing inside link text, including emphasis, code spans, images, and link titles.
