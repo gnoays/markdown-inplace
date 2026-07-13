@@ -19,7 +19,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npx @vscode/vsce package
+      - run: npx @vscode/vsce package --no-rewrite-relative-links
       - id: vsix
         shell: bash
         run: echo "path=$(ls *.vsix | head -n 1)" >> "$GITHUB_OUTPUT"
